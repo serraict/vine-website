@@ -1,0 +1,8 @@
+{
+  "name": "vine-website",
+  "private": true,
+  "devDependencies": {
+    "markdownlint-cli2": "0.21.0",
+    "prettier": "3.8.1"
+  }
+}

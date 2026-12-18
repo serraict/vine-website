@@ -1,0 +1,3 @@
+# Includes are page fragments, so they don't start with a heading
+extends: ../../.markdownlint.yaml
+MD041: false

@@ -1,0 +1,4 @@
+# Prettier handles line length; long links and tables cannot be wrapped
+MD013: false
+# MkDocs admonition bodies look like indented code blocks
+MD046: false
