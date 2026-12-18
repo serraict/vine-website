@@ -5,7 +5,7 @@ MKDOCS := $(VENV)/bin/mkdocs
 NODE_STAMP := node_modules/.package-lock.json
 MARKDOWN := README.md "docs/**/*.md"
 
-.PHONY: serve format lint
+.PHONY: serve format lint spell
 serve: $(MKDOCS)
 	$(MKDOCS) serve
 
@@ -18,6 +18,10 @@ format: $(NODE_STAMP)
 lint: $(NODE_STAMP)
 	npx prettier --check $(MARKDOWN)
 	npx markdownlint-cli2 $(MARKDOWN)
+
+# Check Dutch spelling and grammar in docs/ with LanguageTool (ltex-ls-plus)
+spell:
+	python3 scripts/spell.py
 
 # Create the venv and (re)install when requirements.txt changes
 $(MKDOCS): requirements.txt

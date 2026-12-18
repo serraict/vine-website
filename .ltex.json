@@ -1,0 +1,15 @@
+{
+  "ltex": {
+    "language": "nl",
+    "disabledRules": {
+      "nl": [
+        "NL_SIMPLE_REPLACE",
+        "WHITESPACE_RULE",
+        "DOUBLE_PUNCTUATION",
+        "SPATIE_NA",
+        "UPPERCASE_SENTENCE_START",
+        "MACHTE"
+      ]
+    }
+  }
+}
