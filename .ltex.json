@@ -10,6 +10,11 @@
         "UPPERCASE_SENTENCE_START",
         "MACHTE"
       ]
+    },
+    "hiddenFalsePositives": {
+      "nl": [
+        "{\"rule\": \"STAM_ZONDER_IK\", \"sentence\": \".*koop nu.*schrijf me in op de wachtlijst.*\"}"
+      ]
     }
   }
 }

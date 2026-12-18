@@ -18,15 +18,16 @@ leermateriaal
 
 | Op jouw server 🏠                     | In jouw cloud 😶‍🌫️                      | In de cloud van Serra ⏳       |
 | ------------------------------------- | ------------------------------------- | ------------------------------ |
-| €9.876, één keer                      | €975/ mnd                             | €1975/ mnd                     |
+| € 9.876, één keer                     | € 975/ maand                          | € 1975/ maand                  |
 | [koop nu](mailto:marijn@serraict.com) | [koop nu](mailto:marijn@serraict.com) | schrijf me in op de wachtlijst |
 
 ## Advies, Support & Ontwikkeling
 
-Realiseer maatwerk- en integratieoplossingen op basis van Serra Vine - €109/ uur
+Realiseer maatwerk- en integratieoplossingen op basis van Serra Vine - € 109/
+uur
 
-Realiseer data- en AI oplossingen op basis van Serra Vine - €109/ uur
+Realiseer data- en AI-oplossingen op basis van Serra Vine - € 109/ uur
 
-Management- en procesadvies - €139/ uur
+Management- en procesadvies - € 139/ uur
 
-Onderhoudscontract Serra Vine - €1089/ jaar (backup, hulp op afstand)
+Onderhoudscontract Serra Vine - € 1089/ jaar (back-up, hulp op afstand)
