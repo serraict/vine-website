@@ -5,4 +5,4 @@
 
     | Kwekerij 1 | Kwekerij 2 | Kwekerij 3 |
     | --- | --- | --- |
-    | 🪴 ✅ Geboekt | 🍅 ⏳ in afwachting | 🪴 🌸 🍅 [Boek nu](mailto:marijn@serraict.com) |
+    | 🪴 ✅ Geboekt | 🪴 ✅ Geboekt | 🪴 🌸 🍅 [Boek nu](mailto:marijn@serraict.com) |
